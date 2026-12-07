@@ -1,8 +1,8 @@
 # vibe-check-01
 
-![Vibe Check](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b.svg)
-![Rank](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/vedreal/vibe-check-01/rank.svg)
-![Reward](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/vedreal/vibe-check-01/reward.svg)
+[![make.fun · u-pucuys-vibe-check-d15fe71b](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
+[![rank](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/vedreal/vibe-check-01/rank.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
+[![reward](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/vedreal/vibe-check-01/reward.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
 
 Entry for the make.fun **Vibe Check** bounty
 (`u-pucuys-vibe-check-d15fe71b`): one funny, specific line naming the vibe
